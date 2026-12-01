@@ -1,3 +1,6 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+
 # pg_query [ ![](https://img.shields.io/gem/v/pg_query.svg)](https://rubygems.org/gems/pg_query) [ ![](https://img.shields.io/gem/dt/pg_query.svg)](https://rubygems.org/gems/pg_query)
 
 This Ruby extension uses the actual PostgreSQL server source to parse SQL queries and return the internal PostgreSQL parsetree.
